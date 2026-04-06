@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+src/pipeline.py
+src/quality_checks.py
+src/run_pipeline.py
+src/ai_data_pipeline_python.egg-info/PKG-INFO
+src/ai_data_pipeline_python.egg-info/SOURCES.txt
+src/ai_data_pipeline_python.egg-info/dependency_links.txt
+src/ai_data_pipeline_python.egg-info/requires.txt
+src/ai_data_pipeline_python.egg-info/top_level.txt
+tests/test_pipeline.py
+tests/test_quality.py
